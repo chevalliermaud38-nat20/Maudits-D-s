@@ -3239,6 +3239,179 @@
       "actionsLegendaire": "",
       "reactions": "",
       "id": "1794654662487"
+    },
+    {
+      "nom": "Ludmilla Vilisevic - Fiancée Strahd",
+      "type": "Mort-vivant",
+      "taille": "Moyenne",
+      "ca": "16",
+      "pv": "105",
+      "alignement": "Neutre Mauvais",
+      "legendaire": false,
+      "fd": "8",
+      "vitesse": "9m",
+      "bonusInitiative": 3,
+      "caracteristiques": {
+        "Force": 16,
+        "Dextérité": 16,
+        "Constitution": 16,
+        "Intelligence": 18,
+        "Sagesse": 10,
+        "Charisme": 12
+      },
+      "competences": "**Jets de sauvegarde** Dextérité +6, Sagesse +3.\n**Compétences** Perception +3, Discrétion +6, Arcanes +7.\n**Résistances aux dégâts** nécrotiques ; contondants, perforants et tranchants provenant d'attaques non magiques.",
+      "sens": "vision dans le noir 18 m, Perception passive 13.",
+      "langues": "Abyssal, commun, draconique, infernal.",
+      "equipement": "",
+      "traits": "**Métamorphe.** Si elle n'est pas dans l'eau courante ou en plein soleil, Ludmilla peut utiliser son action pour se transformer en nuage de brume ou reprendre sa forme normale.\n\n__Sous forme de brume :__\n- Ne peut entreprendre aucune action, parler ou manipuler d'objet.\n- Vitesse de vol de 6 m.\n- Elle peut traverser les espaces étroits.\n- Avantage aux jets de sauvegarde de Force, Dextérité et Constitution.\n- Immunisée aux dégâts non magiques, sauf ceux provenant du soleil.\n\n**Régénération. ** Récupère 10 PV au début de son tour si elle possède au moins 1 PV et n'est ni en plein soleil ni dans l'eau courante. Si elle subit des dégâts radiants ou des dégâts provenant d'eau bénite, ce trait ne fonctionne pas au début de son prochain tour.\n\n**Escalade arachnéenne.** Elle peut escalader les surfaces difficiles, y compris les plafonds, sans effectuer de test.\n\n**Faiblesses vampiriques.**\n- Invitation : elle ne peut entrer dans une résidence sans invitation d'un occupant.\n- Eau courante : elle subit 20 dégâts d'acide si elle termine son tour dans l'eau courante.\n- Pieu dans le cœur : elle est détruite si une arme perforante en bois lui transperce le cœur alors qu'elle est neutralisée dans son lieu de repos.\n- Sensibilité au soleil : elle subit 20 dégâts radiants au début de son tour sous la lumière du soleil et a un désavantage aux jets d'attaque et tests de caractéristique tant qu'elle y est exposée.",
+      "actions": "**Incantation :**\n- Caractéristique d'incantation : Intelligence.\n- DD de sauvegarde : 15.\n- Bonus d'attaque magique : +7.\n\n**Multiattaque.** Ludmilla effectue deux attaques, dont une seule peut être une morsure.\n\n**Morsure. **Attaque au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 6 (1d6 + 3) dégâts perforants et 7 (2d6) dégâts nécrotiques. La cible doit être agrippée par Ludmilla, neutralisée ou entravée. Son maximum de points de vie diminue d'un montant égal aux dégâts nécrotiques subis, et Ludmilla récupère autant de PV. Cette réduction dure jusqu'à la fin d'un repos long. La cible meurt si son maximum de PV tombe à 0.\n\n**Griffes.** Attaque au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 8 (2d4 + 3) dégâts tranchants. Ludmilla peut choisir de ne pas infliger de dégâts et d'agripper la cible à la place (DD d'évasion 13).",
+      "sortsPrepares": [
+        "sort-0204",
+        "sommeil",
+        "1794403833877",
+        "eclair-1",
+        "1794668350617"
+      ],
+      "slotsSorts": {
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3
+      },
+      "actionsLegendaire": "",
+      "reactions": "Évasion brumeuse (Recharge 5–6). Lorsqu'une créature touche Ludmilla avec une attaque, elle peut se transformer en nuage de brume.",
+      "id": "1797601591306"
+    },
+    {
+      "nom": "Anastrasya Karelova - fiancée de Strahd",
+      "type": "Mort-vivant",
+      "taille": "Moyenne",
+      "ca": "16 (18 avec bouclier animé)",
+      "pv": "105",
+      "alignement": "Loyal Mauvais",
+      "legendaire": false,
+      "fd": "7",
+      "vitesse": "9 m (6 cases)",
+      "bonusInitiative": 3,
+      "caracteristiques": {
+        "Force": 16,
+        "Dextérité": 16,
+        "Constitution": 16,
+        "Intelligence": 11,
+        "Sagesse": 10,
+        "Charisme": 18
+      },
+      "competences": "**Compétences** Perception +3, Discrétion +6, Tromperie +7.\n**Jets de sauvegarde** Dextérité +6, Sagesse +3.\n**Résistances** nécrotique ; contondant, perforant et tranchant non magiques.",
+      "sens": "vision dans le noir 18 m, Perception passive 13.",
+      "langues": "commun, elfique",
+      "equipement": "",
+      "traits": "**Métamorphe** Anastrasya peut utiliser son action pour se transformer en :\n- Chauve-souris de taille TP.\n- Loup de taille M.\n- Nuage de brume.\nElle retrouve sa forme normale lorsqu'elle meurt. Ses caractéristiques restent identiques, sauf sa taille et de sa vitesse.\n\n**Régénération** Récupère 10 PV au début de son tour si elle possède au moins 1 PV et n'est pas exposée au soleil ou dans l'eau courante.\nLes dégâts radiants ou provenant d'eau bénite interrompent cette régénération au tour suivant.\n\n**Armes animées**\n__Épée longue animée :__\n- Elle possède les propriétés d'une épée volante.\n- Elle agit à son propre rang d'initiative.\n- Anastrasya peut lui ordonner d'attaquer en utilisant son action bonus.\n- Elle effectue deux attaques à l'épée longue contre une cible qu'Anastrasya voit.\n\n**Bouclier animé**\n- Il flotte sous son contrôle.\n- Il lui donne une CA de 18.\n- Il ne peut pas être pris pour cible ou endommagé par des attaques ou des sorts tant qu'il est sous son contrôle.\n\n**Faiblesses vampiriques**\n- Invitation nécessaire pour entrer dans une résidence.\n- 20 dégâts d'acide si elle termine son tour dans l'eau courante.\n- Pieu dans le cœur lorsqu'elle est neutralisée dans son lieu de repos.\n- 20 dégâts radiants au début de son tour sous la lumière du soleil, avec désavantage aux attaques et tests de caractéristique.",
+      "actions": "**Multiattaque.** Anastrasya effectue deux attaques, dont une seule peut être une morsure.\n\n**Morsure. ** +6 au toucher, allonge 1,50 m. Une créature consentante ou agrippée, neutralisée ou entravée.\n- 1d6 + 3 dégâts perforants.\n- 2d6 dégâts nécrotiques.\n- Réduit les PV maximum de la cible du montant des dégâts nécrotiques.\n- Anastrasya récupère autant de PV.\n\n**Griffes.** +6 au toucher, 1,50 m.\n- 2d4 + 3 dégâts tranchants.\n- Elle peut agripper la cible à la place d'infliger les dégâts.\n- DD d'évasion 13.\n\n**Charme** Anastrasya cible un humanoïde qu'elle voit dans un rayon de 9 m.\nLa cible doit réussir un JDS de Sagesse DD 15 ou être charmée pendant 24 heures.\nLa victime :\n- considère Anastrasya comme une amie de confiance qui doit être protégée et écoutée ;\n- n'est pas directement contrôlée ;\n- exécute ses demandes et actions de la manière la plus favorable possible.\n*Si Anastrasya ou ses compagnons lui font du mal, la victime peut refaire son jet de sauvegarde.*\nUne cible qui réussit son jet ou qui met fin à l'effet devient immunisée à son Charme pendant 24 heures.\nElle ne peut avoir qu'une seule cible charmée à la fois.\n\n**Enfants de la nuit — 1/jour**\nAnastrasya peut appeler :\n- 2d4 nuées de chauves-souris ou de rats si elle est à l'intérieur ;\n- 3d6 loups si elle est à l'extérieur.\nLes créatures arrivent en 1d4 rounds, obéissent à ses ordres et restent une heure, jusqu'à sa mort ou jusqu'à ce qu'elle les renvoie avec une action bonus.",
+      "sortsPrepares": [],
+      "slotsSorts": {},
+      "actionsLegendaire": "",
+      "reactions": "",
+      "id": "1797602907444"
+    },
+    {
+      "nom": "Volenta Popofsky",
+      "type": "Mort-vivant",
+      "taille": "Moyenne",
+      "ca": "16",
+      "pv": "105",
+      "alignement": "Chaotique Mauvais",
+      "legendaire": false,
+      "fd": "8",
+      "vitesse": "9",
+      "bonusInitiative": 4,
+      "caracteristiques": {
+        "Force": 16,
+        "Dextérité": 18,
+        "Constitution": 16,
+        "Intelligence": 11,
+        "Sagesse": 10,
+        "Charisme": 12
+      },
+      "competences": "**Jets de sauvegarde** Dextérité +6, Sagesse +3.\n**Compétences** Perception +3, Discrétion +6.\n**Résistances**nécrotique ; contondant, perforant et tranchant provenant d'attaques non magiques.",
+      "sens": "vision dans le noir 18 m, Perception passive 13.",
+      "langues": "commun",
+      "equipement": "**Amulette de Volenta — Le cœur sanguinaire**\nUne pierre rouge sombre, enchâssée dans un pendentif en forme de cœur. Elle semble pulser au rythme de celui qui la porte.",
+      "traits": "**Régénération.** Récupère 10 PV au début de son tour si elle possède au moins 1 PV et n'est pas en plein soleil ou dans l'eau courante. Si elle subit des dégâts radiants ou provenant d'eau bénite, ce trait ne fonctionne pas au début de son prochain tour.\n\n**Assassin.** Pendant son premier tour de combat, Volenta possède l'avantage aux jets d'attaque contre toute créature qui n'a pas encore joué. Toute attaque qu'elle réussit contre une créature surprise est un coup critique.\n\n**Évasion.** Si Volenta doit effectuer un JdS de Dextérité pour ne subir que la moitié des dégâts, elle ne subit aucun dégât en cas de réussite et seulement la moitié en cas d'échec. Elle ne peut pas utiliser cette capacité si elle est neutralisée.\n\n**Frénésie sanglante.** Volenta possède l'avantage aux jets d'attaque au corps à corps contre toute créature qui ne possède pas tous ses PV.\n\n**Escalade arachnéenne.** Elle peut escalader les surfaces difficiles, y compris les plafonds, sans effectuer de test.\n\n**Faiblesses vampiriques.**\n- Invitation : elle ne peut entrer dans une résidence sans invitation d'un occupant.\n- Eau courante : elle subit 20 dégâts d'acide si elle termine son tour dans l'eau courante.\n- Pieu dans le cœur : elle est détruite si une arme perforante en bois lui transperce le cœur alors qu'elle est neutralisée dans son lieu de repos.\n- Sensibilité au soleil : elle subit 20 dégâts radiants au début de son tour sous la lumière du soleil et a un désavantage aux attaques et tests de caractéristique tant qu'elle y est exposée.",
+      "actions": "**Multiattaque.** Volenta effectue deux attaques, dont une seule peut être une morsure.\n\n**Morsure.** Attaque au corps à corps : +7 au toucher, allonge 1,50 m, une créature consentante ou agrippée, neutralisée ou entravée.\n- Touché : 7 (1d6 + 4) dégâts perforants et 7 (2d6) dégâts nécrotiques.\n- Le maximum de PV de la cible diminue d'un montant égal aux dégâts nécrotiques subis.\n- Volenta récupère autant de PV.\n- Cette réduction dure jusqu'à la fin d'un repos long. La cible meurt si son maximum de PV tombe à 0.\n\n**Griffes.** Attaque au corps à corps : +7 au toucher, allonge 1,50 m, une créature.\n- Touché : 9 (2d4 + 4) dégâts tranchants.\n- Volenta peut agripper la cible au lieu d'infliger les dégâts (DD d'évasion 13).\nAttaque sournoise (1/tour). Volenta inflige 14 (4d6) dégâts supplémentaires lorsqu'elle touche une créature avec une attaque si elle possède l'avantage au jet d'attaque, ou si un allié de Volenta se trouve à 1,50 m de la cible et qu'elle ne subit pas de désavantage au jet d'attaque.",
+      "sortsPrepares": [],
+      "slotsSorts": {},
+      "actionsLegendaire": "",
+      "reactions": "**Absorption sanglante (Réaction).**\nLorsqu'elle subit des dégâts, Volenta peut utiliser sa réaction pour réduire ces dégâts de 2d6.\nL'amulette absorbe l'énergie de l'attaque et sa pierre s'illumine brièvement.\n- Une utilisation par réaction : elle peut donc s'en servir une fois par round au maximum.\n- Elle ne peut pas réduire les dégâts en dessous de 0.",
+      "id": "1797603513607"
+    },
+    {
+      "nom": "Escher - fiancé de Strahd",
+      "type": "Mort-vivant",
+      "taille": "Moyenne",
+      "ca": "16",
+      "pv": "82",
+      "alignement": "Neutre Mauvais",
+      "legendaire": false,
+      "fd": "5",
+      "vitesse": "9m",
+      "bonusInitiative": 0,
+      "caracteristiques": {
+        "Force": 16,
+        "Dextérité": 16,
+        "Constitution": 16,
+        "Intelligence": 11,
+        "Sagesse": 10,
+        "Charisme": 16
+      },
+      "competences": "**Jets de sauvegarde :** Dextérité +6, Sagesse +3  \n**Compétences :** Perception +3, Discrétion +6  \n**Résistances aux dégâts :** nécrotiques ; contondants, perforants et tranchants provenant d'attaques non magiques.  ",
+      "sens": "vision dans le noir 18 m, Perception passive 13  ",
+      "langues": "commun, elfique  ",
+      "equipement": "",
+      "traits": "**Régénération.** Escher récupère 10 PV au début de son tour s'il possède au moins 1 PV et n'est pas exposé au soleil ou dans l'eau courante. S'il subit des dégâts radiants ou provenant d'eau bénite, ce trait ne fonctionne pas au début de son prochain tour.\n\n**Escalade arachnéenne.** Escher peut escalader les surfaces difficiles, y compris les plafonds, sans effectuer de test.\n\n**Faiblesses vampiriques.**\n\n- **Interdiction.** Escher ne peut entrer dans une résidence sans invitation d'un occupant.\n- **Eau courante.** Escher subit 20 dégâts d'acide lorsqu'il termine son tour dans l'eau courante.\n- **Pieu dans le cœur.** Escher est détruit si une arme perforante en bois lui transperce le cœur alors qu'il est neutralisé dans son lieu de repos.\n- **Sensibilité au soleil.** Escher subit 20 dégâts radiants au début de son tour sous la lumière du soleil et a un désavantage aux jets d'attaque et tests de caractéristique tant qu'il y est exposé.\n",
+      "actions": "**Incantation.** Escher est un lanceur de sorts de niveau 4. Sa caractéristique d'incantation est le Charisme (DD de sauvegarde 14, +6 au toucher avec ses attaques de sort).\n\n**Multiattaque.** Escher effectue deux attaques, dont une seule peut être une morsure.\n\n**Morsure.** Attaque au corps à corps : +6 au toucher, allonge 1,50 m, une créature consentante ou agrippée, neutralisée ou entravée.\nTouché : 6 (1d6 + 3) dégâts perforants et 7 (2d6) dégâts nécrotiques. Le maximum de PV de la cible diminue d'un montant égal aux dégâts nécrotiques subis, et Escher récupère autant de PV. Cette réduction dure jusqu'à la fin d'un repos long. La cible meurt si son maximum de PV tombe à 0.\n\n**Griffes.** Attaque au corps à corps : +6 au toucher, allonge 1,50 m, une créature.\nTouché : 8 (2d4 + 3) dégâts tranchants. Au lieu d'infliger des dégâts, Escher peut agripper la cible (DD d'évasion 13).",
+      "sortsPrepares": [
+        "sort-0005",
+        "sommeil",
+        "sort-0203",
+        "1794668023630",
+        "1794667631091",
+        "moquerie-cruelle"
+      ],
+      "slotsSorts": {},
+      "actionsLegendaire": "",
+      "reactions": "",
+      "id": "1797604004352"
+    },
+    {
+      "nom": "Epée longue animée de Anastrasya Karelova",
+      "type": "Monstre construit",
+      "taille": "Petite",
+      "ca": "17",
+      "pv": "17",
+      "alignement": "Neutre",
+      "legendaire": false,
+      "fd": "1/4",
+      "vitesse": "15 m (vol) (10 cases)",
+      "bonusInitiative": 0,
+      "caracteristiques": {
+        "Force": 12,
+        "Dextérité": 15,
+        "Constitution": 11,
+        "Intelligence": 1,
+        "Sagesse": 5,
+        "Charisme": 1
+      },
+      "competences": "**Jets de sauvegarde :** aucun  \n**Résistances aux dégâts :** aucune  \n**Immunités aux dégâts :** poison, psychique  \n**Immunités aux états :** aveuglé, charmé, assourdi, effrayé, paralysé, pétrifié, empoisonné, à terre ",
+      "sens": "vision aveugle 18 m (aveugle au-delà), Perception passive 7",
+      "langues": "-",
+      "equipement": "",
+      "traits": "**Sensibilité à l'antimagie.** L'épée est neutralisée lorsqu'elle se trouve dans un champ antimagie. Si elle est ciblée par Dissipation de la magie, elle doit réussir un jet de sauvegarde de Constitution contre le DD du lanceur de sorts ou être neutralisée pendant 1 min.\n\n**Fausse apparence.** Tant qu'elle reste immobile et ne vole pas, l'épée est indiscernable d'une épée longue ordinaire.\n\n**Arme liée.** L'épée est magiquement liée à Anastrasya Karelova. Elle obéit à ses ordres télépathiques tant qu'elle se trouve à 15 m ou moins d'elle.\n\nSi Anastrasya est neutralisée ou meurt, l'épée tombe au sol et devient inerte. Elle ne peut plus attaquer jusqu'à ce qu'Anastrasya reprenne le contrôle ou qu'une autre magie l'anime.\n",
+      "actions": "",
+      "sortsPrepares": [],
+      "slotsSorts": {},
+      "actionsLegendaire": "**Danse des lames.** Sur ordre télépathique d'Anastrasya (AB), l'épée effectue deux attaques d'épée longue contre une cible qu'elle voit dans un rayon de 15 m.\n\n**Épée longue. **Attaque au corps à corps : +3 au toucher, allonge 1,50 m, une cible.\nTouché : 5 (1d8 + 1) dégâts tranchants.",
+      "reactions": "",
+      "id": "1797604525399"
     }
   ],
   "personnages": [
@@ -3656,6 +3829,42 @@
             },
             {
               "monstreId": "monster-1791660422816-2",
+              "quantite": 1
+            }
+          ]
+        },
+        {
+          "categorie": "Le château de Ravenloft",
+          "id": "1797600546693-knkpu31k9",
+          "nom": "Diner amical",
+          "description": "Va surtout permettre de regarder facilement les fiches des personnages",
+          "monstres": [
+            {
+              "monstreId": "1797601591306",
+              "quantite": 1
+            },
+            {
+              "monstreId": "monster-1791660422816-0",
+              "quantite": 1
+            },
+            {
+              "monstreId": "1797604004352",
+              "quantite": 1
+            },
+            {
+              "monstreId": "1797602907444",
+              "quantite": 1
+            },
+            {
+              "monstreId": "1797603513607",
+              "quantite": 1
+            },
+            {
+              "monstreId": "1797604525399",
+              "quantite": 1
+            },
+            {
+              "monstreId": "monster-1791660422816-1",
               "quantite": 1
             }
           ]
