@@ -1512,6 +1512,210 @@
         "Magicien"
       ],
       "id": "1794670483226"
+    },
+    {
+      "nom": "Main de mage",
+      "ecole": "Évocation",
+      "niveau": "0 (Cantrip)",
+      "tempsIncantation": "Action",
+      "portee": "9 m",
+      "duree": "1 minute",
+      "composantes": [
+        "V",
+        "S"
+      ],
+      "concentration": false,
+      "rituel": false,
+      "descriptif": "Une main spectrale et flottante apparaît à un endroit que vous choisissez à portée. La main reste active pendant toute la durée du sort. Elle disparaît si elle s'éloigne de vous de plus de 9 mètres ou si vous relancez ce sort.\nLorsque vous lancez ce sort, vous pouvez utiliser la main pour manipuler un objet, ouvrir une porte ou un contenant déverrouillé, ranger ou récupérer un objet d'un contenant ouvert, ou vider le contenu d'une fiole.\nPar une action Magie lors de vos tours ultérieurs, vous pouvez continuer de contrôler la main ainsi. Cette action vous permet de déplacer la main jusqu'à 9 mètres.\nLa main ne peut pas attaquer, ni activer des objets magiques, ni porter plus de 5 kg.",
+      "classes": [
+        "Barde",
+        "Ensorceleur",
+        "Orc",
+        "Magicien"
+      ],
+      "id": "1797708065369"
+    },
+    {
+      "nom": "Rayon empoisonné",
+      "ecole": "Nécromancie",
+      "niveau": "1",
+      "tempsIncantation": "Action",
+      "portee": "18 m",
+      "duree": "Instantanée",
+      "composantes": [
+        "V",
+        "S"
+      ],
+      "concentration": false,
+      "rituel": false,
+      "descriptif": "Vous tirez un rayon verdâtre sur une créature à portée. Effectuez une attaque de sort à distance contre la cible. Si l'attaque touche, la cible subit 2d8 dégâts de poison et l'état Empoisonné jusqu'à la fin de votre prochain tour.\nEmplacement de niveau supérieur. Les dégâts augmentent de 1d8 pour chaque niveau d'emplacement de sort supérieur à 1.",
+      "classes": [
+        "Ensorceleur",
+        "Magicien"
+      ],
+      "id": "1797708255645"
+    },
+    {
+      "nom": "Cécité/surdité",
+      "ecole": "Transmutation",
+      "niveau": "2",
+      "tempsIncantation": "Action",
+      "portee": "36 m",
+      "duree": "1 min",
+      "composantes": [
+        "V"
+      ],
+      "concentration": false,
+      "rituel": false,
+      "descriptif": "Une créature que vous pouvez voir à portée doit réussir un jet de sauvegarde de Constitution, ou subir l'état Aveuglé ou Assourdi (selon votre choix) pendant toute la durée du sort. À la fin de chacun de ses tours, la cible renouvelle son jet de sauvegarde, mettant fin au sort sur elle-même en cas de réussite.\n***Emplacement de niveau supérieur***. Vous pouvez cibler une créature supplémentaire pour chaque niveau d'emplacement de sort supérieur à 2.",
+      "classes": [
+        "Barde",
+        "Clerc",
+        "Ensorceleur",
+        "Magicien"
+      ],
+      "id": "1797708333045"
+    },
+    {
+      "nom": "Lévitation",
+      "ecole": "Transmutation",
+      "niveau": "2",
+      "tempsIncantation": "Action",
+      "portee": "18 m",
+      "duree": "Jusqu'à 10 minutes",
+      "composantes": [
+        "V",
+        "S",
+        "M"
+      ],
+      "concentration": true,
+      "rituel": false,
+      "descriptif": "Une créature ou un objet mobile de votre choix, que vous pouvez voir à portée, s'élève verticalement jusqu'à 6 mètres et reste suspendu pendant toute la durée du sort. Le sort peut faire léviter un objet pesant jusqu'à 250 kg. Une créature non consentante qui réussit un jet de sauvegarde de Constitution n'est pas affectée.\nLa cible ne peut se déplacer qu'en s'appuyant contre un objet ou une surface fixe à portée (comme un mur ou un plafond), ce qui lui permet de se déplacer comme si elle grimpait. Vous pouvez modifier l'altitude de la cible jusqu'à 6 mètres dans les deux sens pendant votre tour. Si vous êtes la cible, vous pouvez vous déplacer vers le haut ou vers le bas. Sinon, vous pouvez prendre une action Magie pour déplacer la cible, qui doit rester à portée du sort.\nÀ la fin du sort, la cible retombe doucement au sol si elle est toujours en l'air.",
+      "classes": [
+        "Ensorceleur",
+        "Magicien"
+      ],
+      "id": "1797708447165"
+    },
+    {
+      "nom": "Contresort",
+      "ecole": "Abjuration",
+      "niveau": "3",
+      "tempsIncantation": "Réaction, que vous prenez lorsque vous voyez une créature dans un rayon de 18 mètres lancer un sort avec des composantes verbales, somatiques ou matérielles",
+      "portee": "18 m",
+      "duree": "Instantanée",
+      "composantes": [
+        "S"
+      ],
+      "concentration": false,
+      "rituel": false,
+      "descriptif": "Vous tentez d'interrompre une créature en train de lancer un sort. La créature doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, le sort se dissipe sans effet, et l'action, l'action Bonus ou la Réaction utilisée pour le lancer est perdue. Si ce sort a été lancé avec un emplacement de sort, celui-ci n'est pas dépensé.",
+      "classes": [
+        "Ensorceleur",
+        "Magicien",
+        "Orc"
+      ],
+      "id": "1797708504084"
+    },
+    {
+      "nom": "Invisibilité suprême",
+      "ecole": "Illusion",
+      "niveau": "4",
+      "tempsIncantation": "Jusqu'à 1 minute",
+      "portee": "Contact",
+      "duree": "Action",
+      "composantes": [
+        "V",
+        "S"
+      ],
+      "concentration": true,
+      "rituel": false,
+      "descriptif": "Une créature que vous touchez obtient l'état Invisible jusqu'à la fin du sort.",
+      "classes": [
+        "Barde",
+        "Ensorceleur",
+        "Magicien"
+      ],
+      "id": "1797708571591"
+    },
+    {
+      "nom": "Héroïsme",
+      "ecole": "Enchantement",
+      "niveau": "1",
+      "tempsIncantation": "Action",
+      "portee": "Contact",
+      "duree": "Jusqu'à 1 minute",
+      "composantes": [
+        "V",
+        "S"
+      ],
+      "concentration": true,
+      "rituel": false,
+      "descriptif": "Une créature consentante que vous touchez est imprégnée de bravoure. Jusqu'à la fin du sort, elle est immunisée contre l'état Effrayé et gagne des points de vie temporaires égaux au modificateur de votre caractéristique d'incantation au début de chacun de ses tours.\n***Emplacement de niveau supérieur.*** Vous pouvez cibler une créature supplémentaire pour chaque niveau d'emplacement de sort supérieur à 1.",
+      "classes": [
+        "Barde",
+        "Paladin"
+      ],
+      "id": "1797708660610"
+    },
+    {
+      "nom": "Murmures dissonants",
+      "ecole": "Enchantement",
+      "niveau": "1",
+      "tempsIncantation": "Action",
+      "portee": "18 m",
+      "duree": "Instantanée",
+      "composantes": [
+        "V"
+      ],
+      "concentration": false,
+      "rituel": false,
+      "descriptif": "Une créature de votre choix que vous pouvez voir portée entend une mélodie discordante dans son esprit. La cible effectue un jet de sauvegarde de Sagesse. En cas d'échec, elle subit 3d6 dégâts psychiques et doit immédiatement utiliser sa Réaction, si elle en a une, pour s'éloigner le plus loin possible de vous, en empruntant le chemin le plus sûr. En cas de réussite, la cible subit seulement la moitié des dégâts.\n***Emplacement de niveau supérieur.*** Les dégâts augmentent de 1d6 pour chaque niveau d'emplacement de sort supérieur à 1.",
+      "classes": [
+        "Barde"
+      ],
+      "id": "1797708727990"
+    },
+    {
+      "nom": "Lueurs féeriques",
+      "ecole": "Évocation",
+      "niveau": "1",
+      "tempsIncantation": "Action",
+      "portee": "18 m",
+      "duree": "Jusqu'à 1 minute",
+      "composantes": [
+        "V"
+      ],
+      "concentration": true,
+      "rituel": false,
+      "descriptif": "Les objets situés dans un Cube de 6 mètres de côté à portée sont entourés d'une lumière bleue, verte ou violette (selon votre choix). Toute créature présente dans le Cube est également délimitée si elle rate un jet de sauvegarde de Dextérité. Pendant la durée du sort, les objets et les créatures affectées émettent une Lumière faible sur un rayon de 3 mètres et ne peuvent pas bénéficier de l'état Invisible.\nLes jets d'attaque contre une créature ou un objet affecté ont un Avantage si l'attaquant peut le voir.",
+      "classes": [
+        "Barde",
+        "Druide"
+      ],
+      "id": "1797708821622"
+    },
+    {
+      "nom": "Amis|Faux amis",
+      "ecole": "Enchantement",
+      "niveau": "0 (Cantrip)",
+      "tempsIncantation": "Action",
+      "portee": "3 m",
+      "duree": "Jusqu'à 1 minute",
+      "composantes": [
+        "S",
+        "M"
+      ],
+      "concentration": true,
+      "rituel": false,
+      "descriptif": "Vous émettez magiquement un sentiment d'amitié envers une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse ou subir l'état Charmé pendant toute la durée du sort. La cible réussit automatiquement si elle n'est pas Humanoïde, si vous la combattez ou si vous avez lancé ce sort sur elle au cours des dernières 24 heures.\nLe sort prend fin prématurément si la cible subit des dégâts, si vous effectuez un jet d'attaque, infligez des dégâts ou forcez quelqu'un à effectuer un jet de sauvegarde. À la fin du sort, la cible sait que vous l'avez charmée.ute",
+      "classes": [
+        "Barde",
+        "Ensorceleur",
+        "Magicien",
+        "Orc"
+      ],
+      "id": "1797708970744"
     }
   ],
   "monstres": [
