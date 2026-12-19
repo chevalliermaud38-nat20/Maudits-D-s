@@ -3709,14 +3709,14 @@
     {
       "nom": "Finfire",
       "classe": "Rôdeur",
-      "niveau": 5,
+      "niveau": 6,
       "race": "Halfelin",
       "background": "Guide",
       "alignement": "Neutre bon",
       "ca": "14",
-      "pvMax": "39",
+      "pvMax": "54",
       "pvActuels": "39",
-      "vitesse": "9 m (6 cases)",
+      "vitesse": "9 +3m (6 cases)",
       "caracteristiques": {
         "Force": 12,
         "Dextérité": 15,
@@ -3726,7 +3726,7 @@
         "Charisme": 10
       },
       "bonusMaitrise": 3,
-      "competences": "Pendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nStyle de combat. Archerie\n\nAttaque supplémentaire. 2 attaques/action attaque\nInitié à la magie (druide). \n\nChef cuisinier:\nRepas reconstituant. Repot court, si ingrédient nécessaire = 4+BM repas donne 1d8PV supplémentaire\nFriandises. Repos long+1h. BM de friandises : AB> Manger BM PV temp.\n",
+      "competences": "Pendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nPendant toute la durée du sort, vous comprenez le sens littéral de toute langue que vous entendez ainsi que le langage des signes. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ une minute pour lire une page de texte. Ce sort ne décode pas les symboles ni les messages secrets.\nStyle de combat. Archerie\n\nAttaque supplémentaire. 2 attaques/action attaque\nInitié à la magie (druide). \n\nChef cuisinier:\nRepas reconstituant. Repot court, si ingrédient nécessaire = 4+BM repas donne 1d8PV supplémentaire\nFriandises. Repos long+1h. BM de friandises : AB> Manger BM PV temp.\nArpenteur. +3m à la vitesse si pas armure lourde et meme vitesse de nage et escalade",
       "sauvegardes": "Force +4\nDext +5",
       "equipement": "",
       "traits": "Agilité halfeline. Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre mais pas s'arreter.\n\nBrave. AV aux JdS pour ne pas être effrayé ou sortir de l'état effrayé\n\nChance. Lorsque vous obtenez un 1 à un test d20, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat.\n\nDiscrétion naturelle. Si vous êtes dans l'ombre d'une créature plus grande que vous, vous pouvez entreprendre l'action Furtivité",
@@ -3754,7 +3754,7 @@
       "background": "Voyageur",
       "alignement": "Neutre Bon",
       "ca": "13",
-      "pvMax": "31",
+      "pvMax": "52",
       "pvActuels": "31",
       "vitesse": "9 m (6 cases)",
       "caracteristiques": {
@@ -3766,7 +3766,7 @@
         "Charisme": 10
       },
       "bonusMaitrise": 3,
-      "competences": "Compagnon sauvage. Invoquez un esprit de la nature qui prend une forme animale. Action Magie : vous pouvez dépenser un emplacement de sort ou une utilisation de FS pour lancer le sort appel de familier sans composante matérielle. Le familier est une Fée et disparaît après un Repos long.\n\nForme sauvage (FS). Action Bonus (AB) pour se métamorphoser en une forme de Bête connue. La forme s'arrête après \"Niv de druide/2\"heure ou si vous utilisez à nouveau FS, subissiez l'état Incapable d'agir ou mourez ou si vous quittez cette forme (AB).\nNombre d'utilisations : 2 max. Vous en récupérez 1/Repos court, et 2/Repos long.\nForme de bête : vous gardez vos souvenirs, vos langues, vos PV, valeur int. sag.  et char., vos compétences et vos JdS + recevez 3 PV temporaires + Ne pouvez pas lancer de sort mais pas de perte de concentration\n\nAval de la terre.(action Magie) dépensez une FS et choisir un point dans un rayon de 18 m. Des fleurs nourricières et des épines drainantes de vie apparaissent dans une Sphère de 3 m. Chaque créature de votre choix doit effectuer un JdS de Const. contre le DD de sauvegarde des sorts, échec : 2d6 dégâts nécrotiques / réussite : la moitié. Une créature de votre choix dans zone récupère 2d6 PV (niv. 10 (3d6) et 14 (4d6)).\n\nSorts du Cercle de la Terre. Après Repos long, choisissez un type d'environnement : aride, polaire, tempéré ou tropical. Les sorts qui correspondent à votre niveau et inf. sont toujours préparés pour vous.\n\nRegain sauvage. (aucune action requise)\n- 1 fois/vos tours : si plus de FS>dépenser un emplacement de sort pour 1FS.\n-1x/repos long : dépensez une FS pour obtenir un emplacement de sort de niv1.\n\nChanceux. Vous disposez d'un nombre de points de Chance égal à votre bonus de maîtrise et pouvez les dépenser pour les avantages ci-dessous. Vous récupérez vos points de Chance dépensés à la fin d'un Repos long.\nAvantage. Lorsque vous lancez un d20 pour un test de D20, vous pouvez dépenser 1 point de Chance pour vous donner un Avantage.\nDésavantage. Lorsqu'une créature lance un d20 pour un jet d'attaque contre vous, vous pouvez dépenser 1 point de Chance pour lui imposer un Désavantage.",
+      "competences": "**Compagnon sauvage.** Invoquez un esprit de la nature qui prend une forme animale. Action Magie : vous pouvez dépenser un emplacement de sort ou une utilisation de FS pour lancer le sort appel de familier sans composante matérielle. Le familier est une Fée et disparaît après un Repos long.\n\n**Forme sauvage (FS).** A*ction Bonus (AB)* pour se métamorphoser en une forme de Bête connue. La forme s'arrête après \"Niv de druide/2\"heure ou si vous utilisez à nouveau FS, subissiez l'état Incapable d'agir ou mourez ou si vous quittez cette forme (AB).\nNombre d'utilisations : 2 max. Vous en récupérez 1/Repos court, et 2/Repos long.\nForme de bête : vous gardez vos souvenirs, vos langues, vos PV, valeur int. sag.  et char., vos compétences et vos JdS + recevez 3 PV temporaires + Ne pouvez pas lancer de sort mais pas de perte de concentration\n\n**Aval de la terre.** *action Magie* dépensez une FS et choisir un point dans un rayon de 18 m. Des fleurs nourricières et des épines drainantes de vie apparaissent dans une Sphère de 3 m. Chaque créature de votre choix doit effectuer un JdS de Const. contre le DD de sauvegarde des sorts, échec : 2d6 dégâts nécrotiques / réussite : la moitié. Une créature de votre choix dans zone récupère 2d6 PV (niv. 10 (3d6) et 14 (4d6)).\n\n**Sorts du Cercle de la Terre.** Après Repos long, choisissez un type d'environnement : aride, polaire, tempéré ou tropical. Les sorts qui correspondent à votre niveau et inf. sont toujours préparés pour vous.\n\n**Regain sauvage. **(aucune action requise)\n- 1 fois/vos tours : si plus de FS>dépenser un emplacement de sort pour 1FS.\n-1x/repos long : dépensez une FS pour obtenir un emplacement de sort de niv1.\n\n**Chanceux. **Vous disposez d'un nombre de points de Chance égal à votre bonus de maîtrise et pouvez les dépenser pour les avantages ci-dessous. Vous récupérez vos points de Chance dépensés à la fin d'un Repos long.\nAvantage. Lorsque vous lancez un d20 pour un test de D20, vous pouvez dépenser 1 point de Chance pour vous donner un Avantage.\nDésavantage. Lorsqu'une créature lance un d20 pour un jet d'attaque contre vous, vous pouvez dépenser 1 point de Chance pour lui imposer un Désavantage.\n\n**Ressourcement.** *1x / long repos*\n- lancer gratuitement un sort de cercle\n- Lors d'un repos court, récupérer emplacements de sort: ne peut etre de niv6 ou + | somme des niv. druide/2 arrondi au sup. (=3)",
       "sauvegardes": "Int +5\nSag +6",
       "equipement": "",
       "traits": "Ruse gnome. **Vous avez l'avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme**\n\nVision dans le noir. 18 m",
@@ -3774,7 +3774,7 @@
       "slotsSorts": {
         "1": 4,
         "2": 3,
-        "3": 2
+        "3": 3
       },
       "id": "1794574762968"
     },
@@ -3786,7 +3786,7 @@
       "background": "Fermier",
       "alignement": "Loyal Neutre",
       "ca": "16",
-      "pvMax": "54",
+      "pvMax": "66",
       "pvActuels": "54",
       "vitesse": "10,5 m (7 cases)",
       "caracteristiques": {
@@ -3798,11 +3798,13 @@
         "Charisme": 13
       },
       "bonusMaitrise": 3,
-      "competences": "Botte d'arme. Peut être changé à chaque repos long\n\nImposition des mains. Action Bonus - restituez PV à créature (ou vous meme) tout partie de votre réserve (5xniv paladin.). Repos long pour reconstituer réserve. \n5PV de la réserve pour supprimer état Empoisonné\n\nDuel. quand vous tenez 1 seule arme de CaC dans une seule main : +2 jet d'attaque\n\nConduit divin. 2 utilisations. Récupération de 1/repos court et de 2/repos long. > Perception divine\n\nVoeu d'hostilité. utilisez un conduit divin sur créature à 9m. Pendant 1min donne AV. Si créature tombe à 0PV, peut être transférer\n\nAttaque supplémentaire. 2 attaques/action attaque\n\nRobuste. Votre max de PV augmente d'un montant égal au double de votre niveau quand vous gagnez ce don.\nChaque fois que vous gagnez un niveau, votre max de PV augmente de 2PV supplémentaires.\n\nGardien. Aussitot créature dans rayon de 1,5m entreprend désengagement ou attaque autre cible que vous = attaque opportunité \n\nImmobilisation. Touche créature avec attaque d'opportunité, vitesse =0 pour le reste du tour",
+      "competences": "**Botte d'arme.** Peut être changé à chaque repos long\n\n**Imposition des mains.** *Action Bonus* restituez PV à créature (ou vous meme) tout partie de votre réserve (5xniv paladin.). Repos long pour reconstituer réserve. \n5PV de la réserve pour supprimer état Empoisonné\n\n**Duel.** quand vous tenez 1 seule arme de CaC dans une seule main : +2 jet d'attaque\n\n**Conduit divin.** 2 utilisations. Récupération de 1/repos court et de 2/repos long. > Perception divine\n\n**Voeu d'hostilité.** utilisez un conduit divin sur créature à 9m. Pendant 1min donne AV. Si créature tombe à 0PV, peut être transférer\n\n**Attaque supplémentaire.** 2 attaques/action attaque\n\n**Robuste.** Votre max de PV augmente d'un montant égal au double de votre niveau quand vous gagnez ce don.\nChaque fois que vous gagnez un niveau, votre max de PV augmente de 2PV supplémentaires.\n\n**Gardien.** Aussitot créature dans rayon de 1,5m entreprend désengagement ou attaque autre cible que vous = attaque opportunité \n\n**Immobilisation.** Touche créature avec attaque d'opportunité, vitesse =0 pour le reste du tour\n\n**Aura de protection.** *sauf si neutralisé* vous-même et les alliés dans un rayon de 3m (émanation) ajoutez modificateur de cha. (+1 mini) aux JdS (Une fois/ créature si plusieurs paladin)",
       "sauvegardes": "Charisme +4\nSagesse +4",
       "equipement": "",
-      "traits": "Ascendance gigante. (2x/repos long)Endurance de la pierre : Quand vous subissez des dégats vous pouvez jouer votre réaction pour lancer 1d12 + modificateur Const. Réduisez les dégats de la somme.\n\nForte carrure. AV tests carac pour retirer l'état Aggripé. Capacité de charge : considérez \nvotre taille comme un cran supérieur.\n\nForme géante. (niv. 5) : Action bonus: devenir de taille G pendant 10 min max. Avantage tests de Force + vitesse augmente de 3 m ",
-      "sortsConnus": [],
+      "traits": "**Ascendance gigante.** (2x/repos long)Endurance de la pierre : Quand vous subissez des dégats vous pouvez jouer votre réaction pour lancer 1d12 + modificateur Const. Réduisez les dégats de la somme.\n\n**Forte carrure.** AV tests carac pour retirer l'état Aggripé. Capacité de charge : considérez \nvotre taille comme un cran supérieur.\n\n**Forme géante.** (niv. 5) : Action bonus: devenir de taille G pendant 10 min max. Avantage tests de Force + vitesse augmente de 3 m ",
+      "sortsConnus": [
+        "1794403968085"
+      ],
       "slotsSorts": {
         "1": 4,
         "2": 2
@@ -4080,6 +4082,28 @@
             {
               "monstreId": "monster-1791660422816-1",
               "quantite": 1
+            }
+          ]
+        },
+        {
+          "categorie": "Le château de Ravenloft",
+          "nom": "A la sortie du diner amical",
+          "description": "S'ils refusent de dormir",
+          "monstreSearch": "",
+          "monstreQuantite": 1,
+          "id": "1797711143693-og368oz67",
+          "monstres": [
+            {
+              "monstreId": "monster-1791660422816-10",
+              "quantite": 3
+            },
+            {
+              "monstreId": "loup-1",
+              "quantite": 2
+            },
+            {
+              "monstreId": "monster-1791654697168-11",
+              "quantite": 2
             }
           ]
         }
